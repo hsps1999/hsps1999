@@ -34,6 +34,7 @@ Hugo().introduce()
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)
 
 ### AI & Data Science
@@ -54,33 +55,34 @@ Hugo().introduce()
 
 ## 🤖 AI & Machine Learning Journey
 
-Two of my favourite subjects pushed me deep into the world of **Artificial Intelligence with Python**:
+I've explored various paradigms of **Artificial Intelligence** through my academic projects:
 
-- 🧠 **IASA** *(Inteligência Artificial para Sistemas Autónomos)* — Built autonomous agents and reactive architectures using Python. Explored decision-making algorithms, BDI models and intelligent behavior in dynamic environments.
-- 📈 **AA** *(Aprendizagem Automática)* — Applied Machine Learning algorithms from scratch: regression, classification, clustering, neural networks and model evaluation. Heavy use of Python (NumPy, scikit-learn, PyTorch).
+- 🧠 **[IASA](https://github.com/hsps1999/IASA)** *(Inteligência Artificial para Sistemas Autónomos)* — Developed autonomous agents with reactive, deliberative, and reinforcement learning architectures.
+- 📈 **AA** *(Aprendizagem Automática)* — Implemented ML algorithms from scratch: regression, classification, clustering, and neural networks using Python (**NumPy, scikit-learn, PyTorch**).
 
 > *"The goal of AI is to create machines that can think — mine is to understand how."*
+
+---
+
+## 🎓 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| 📱 **[DAM](https://github.com/hsps1999/DAM)** | Android & Kotlin Development — Projects involving Jetpack Compose, Retrofit, and Material 3. | `Kotlin` `Android` `Jetpack Compose` |
+| 🤖 **[IASA](https://github.com/hsps1999/IASA)** | Intelligence in Autonomous Systems — Sampling simulator with specialized AI agents. | `Java` `Python` `AI` |
+| 🎮 **[IAV](https://github.com/hsps1999/IAV)** | Interaction in Virtual Environments — Minecraft-style procedural engine and Voice Interaction. | `Unity` `C#` `Windows Speech API` |
 
 ---
 
 ## 📚 Currently Learning
 
 ```
-📱  Android Development   ████████░░  80%
-🤖  Deep Learning         ██████░░░░  60%
-🌐  Distributed Systems   █████░░░░░  50%
-🎮  Unity & 3D Dev        ████░░░░░░  40%
-🎬  Web Multimedia        ████░░░░░░  40%
+📱  Android / Jetpack Compose ██████████  100%
+🤖  Deep Learning             ████████░░  80%
+🎮  Unity & 3D Dev            ███████░░░  70%
+🌐  Distributed Systems       ██████░░░░  60%
+🎬  Web Multimedia           █████░░░░░  50%
 ```
-
----
-
-## 🎓 Academic Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| 🤖 [DAM_TP1](https://github.com/hsps1999/DAM_TP1) | Getting Started with Kotlin — functional sequences, arrays & algorithms | `Kotlin` `Maven` |
-| 📱 [HelloWorld](https://github.com/hsps1999/HelloWorld) | First Android App — ConstraintLayout, Views & XML resources | `Kotlin` `Android` `XML` |
 
 ---
 
